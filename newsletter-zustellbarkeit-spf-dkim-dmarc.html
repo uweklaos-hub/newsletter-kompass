@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Newsletter-Zustellbarkeit: SPF, DKIM, DMARC und Gmail-Regeln | Newsletter-Kompass</title>
+<meta name="description" content="Newsletter-Zustellbarkeit: Was Gmail von Absendern verlangt, SPF, DKIM, DMARC, Ein-Klick-Abmeldung und Spam-Rate, mit Checkliste für Selbständige.">
+<link rel="canonical" href="https://uweklaos-hub.github.io/newsletter-kompass/newsletter-zustellbarkeit-spf-dkim-dmarc.html">
+<style>
+:root{--bg:#fff;--fg:#1d2430;--mut:#5b6573;--acc:#0b5fff;--line:#e3e7ee;--soft:#f5f7fb}
+@media (prefers-color-scheme:dark){:root{--bg:#12161d;--fg:#e8ecf2;--mut:#a3adbb;--acc:#7aa7ff;--line:#2a3140;--soft:#1a2029}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding-top:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+header a.brand{font-weight:700;font-size:1.15rem;color:var(--fg);text-decoration:none}
+nav{margin-top:6px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.95rem}
+nav a{color:var(--mut);text-decoration:none}nav a:hover{color:var(--acc)}
+h1{font-size:1.9rem;line-height:1.25;margin:28px 0 10px}
+h2{font-size:1.35rem;margin:32px 0 8px}
+p,li{margin:.6em 0}
+a{color:var(--acc)}
+.note{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.92rem;color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:14px 0}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600}
+.cards{display:grid;gap:12px;margin:18px 0}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.card a.t{font-weight:700;font-size:1.05rem;text-decoration:none}
+footer{margin-top:48px;padding-top:16px;padding-bottom:40px;border-top:1px solid var(--line);font-size:.9rem;color:var(--mut)}
+footer a{color:var(--mut)}
+</style></head><body>
+<header><a class="brand" href="index.html">Newsletter-Kompass</a><nav><a href="index.html">Start</a><a href="e-mail-marketing-einstieg.html">Einstieg</a><a href="newsletter-dsgvo-checkliste.html">DSGVO</a><a href="kostenlose-newsletter-tools.html">Gratis-Tools</a><a href="klicktipp-ueberblick.html">KlickTipp</a><a href="klicktipp-kosten.html">Kosten</a><a href="klicktipp-vs-brevo.html">vs. Brevo</a><a href="klicktipp-alternativen.html">Alternativen</a><a href="funnelcockpit-ueberblick.html">FunnelCockpit</a><a href="newsletter-tool-auswahl.html">Auswahlhilfe</a></nav></header>
+<main>
+<h1>Newsletter-Zustellbarkeit: SPF, DKIM, DMARC und die Gmail-Regeln</h1>
+<p>Gmail prüft strenger, wer Newsletter verschickt. Damit deine Mails im Postfach landen und nicht abgelehnt werden, helfen dir die folgenden Punkte. Die Angaben stammen aus den <a href="https://support.google.com/mail/answer/14229414?hl=en-GB" rel="nofollow noopener">Absenderrichtlinien von Google (FAQ)</a>.</p><p class="note"><strong>Werbung / Affiliate-Hinweis:</strong> Diese Seite enthält Affiliate-Links. Kommt über einen solchen Link ein Kauf zustande, erhält der Betreiber eine Provision von Digistore24 bzw. dem Anbieter. Für dich ändert sich der Preis nicht.</p>
+<h2>Für wen gelten die Regeln?</h2>
+<p>Laut Google müssen alle Absender, die an persönliche Gmail-Konten schreiben, die Absenderrichtlinien erfüllen. Die detaillierten Pflichten in der FAQ gelten für <strong>Massenversender</strong>: Wer nahe 5.000 oder mehr Nachrichten pro Tag an persönliche Gmail-Adressen schickt, gilt dauerhaft als Massenversender, auch wenn die Menge später sinkt.</p>
+<p>Die meisten Selbständigen mit kleiner Liste liegen darunter. Unsere Einschätzung: Die Regeln lohnen sich trotzdem, weil sie sauberes Versenden beschreiben und die Tools sie meist mit wenigen Klicks erledigen.</p>
+<h2>Was Google von Massenversendern verlangt</h2>
+<ul><li><strong>SPF und DKIM:</strong> Nachrichten müssen mit beiden Verfahren authentifiziert sein.</li>
+<li><strong>DMARC:</strong> Ein DMARC-Eintrag ist Pflicht, mindestens mit der Richtlinie „none“ (p=none). Die Domain im Absenderfeld muss mit der SPF- oder DKIM-Domain übereinstimmen. Es reicht eine, Google empfiehlt beide.</li>
+<li><strong>Absenderfeld:</strong> Eine @gmail.com-Adresse im Absenderfeld, die nicht von Gmail-Servern verschickt wird, wird bei Massenversendern beanstandet. Nutze eine Adresse auf deiner eigenen Domain.</li>
+<li><strong>TLS:</strong> Nachrichten müssen verschlüsselt per TLS gesendet werden.</li>
+<li><strong>DNS:</strong> Die Domain braucht gültige Vorwärts- und Rückwärts-DNS-Einträge, die sendende IP einen PTR-Eintrag.</li>
+<li><strong>Format:</strong> Nachrichten müssen dem Standard RFC 5322 entsprechen.</li></ul>
+<h2>Abmeldung und Spam-Rate</h2>
+<ul><li><strong>Ein-Klick-Abmeldung:</strong> Pflicht für Marketing- und Werbemails, nicht für Transaktionsmails. Sie funktioniert über den List-Unsubscribe-Header nach RFC 8058 mit genau einer HTTPS-Adresse. Ein mailto-Link oder ein einfacher Weblink genügt nicht.</li>
+<li><strong>Bearbeitung:</strong> Google empfiehlt, Abmeldungen innerhalb von 48 Stunden umzusetzen.</li>
+<li><strong>Spam-Rate:</strong> Die von Nutzern gemeldete Spam-Rate soll unter 0,1 % bleiben und nie 0,3 % oder mehr erreichen. Über 0,3 % verlieren Massenversender die Möglichkeit auf Entlastungsmaßnahmen. Zurück kommen sie erst nach sieben Tagen in Folge unter 0,3 %.</li></ul>
+<h2>Zeitplan laut Google</h2>
+<ul><li>Februar 2024: Anforderungen für Absender mit 5.000 und mehr Nachrichten pro Tag.</li>
+<li>1. Juni 2024: Frist für die Ein-Klick-Abmeldung bei Werbemails mit vorhandenem Abmeldelink.</li>
+<li>November 2025: Gmail beginnt, die Regeln stärker durchzusetzen, mit vorübergehenden und dauerhaften Ablehnungen.</li></ul>
+<h2>Checkliste für deinen Versand</h2>
+<ol><li>Eigene Domain für die Absenderadresse nutzen, keine @gmail.com-Adresse.</li>
+<li>Im Newsletter-Tool die Domain-Authentifizierung (SPF, DKIM) einrichten. Die Anleitung findest du in der Hilfe deines Tools.</li>
+<li>Einen DMARC-Eintrag bei deinem Domain-Anbieter anlegen, zunächst mit p=none.</li>
+<li>Prüfen, ob dein Tool die Ein-Klick-Abmeldung unterstützt. Das gilt bei Werbemails.</li>
+<li>Abmeldungen schnell umsetzen und nur Menschen anschreiben, die zugestimmt haben (<a href="double-opt-in-newsletter-einrichten.html">Double-Opt-in</a>, <a href="newsletter-dsgvo-checkliste.html">DSGVO-Checkliste</a>).</li>
+<li>Beschwerden niedrig halten: passende Inhalte, klare Absender, ehrlicher Betreff (<a href="newsletter-betreffzeile-laenge-tipps.html">Betreffzeile</a>).</li></ol>
+<p>Welches Tool dir die technischen Schritte erleichtert, siehst du in der <a href="newsletter-tool-auswahl.html">Auswahlhilfe</a> und im <a href="klicktipp-ueberblick.html">KlickTipp-Überblick</a>.</p>
+<p><a class="btn" href="https://www.klicktipp.com/?a=234427" rel="sponsored nofollow noopener">KlickTipp beim Anbieter ansehen (Werbung)</a></p>
+<p>Quellen: <a href="https://support.google.com/mail/answer/14229414?hl=en-GB" rel="nofollow noopener">Google, Email sender guidelines FAQ</a>, abgerufen im Dezember 2026.</p>
+<p class="note">Wir haben die Tools nicht selbst getestet. Alle Angaben stützen sich auf veröffentlichte Tests und Herstellerangaben, die Quellen sind verlinkt. Preise und Funktionen können sich ändern, bitte vor dem Kauf beim Anbieter prüfen. Stand der Recherche: 15.12.2026. Keine Rechtsberatung.</p>
+</main>
+<footer><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>
+<p>Newsletter-Kompass: unabhängige Orientierung zu E-Mail-Marketing für Selbständige. Alle Preise ohne Gewähr.</p></footer>
+</body></html>
