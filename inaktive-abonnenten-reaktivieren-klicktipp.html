@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inaktive Abonnenten reaktivieren: So gehst du in KlickTipp vor | Newsletter-Kompass</title>
+<meta name="description" content="Inaktive Newsletter-Abonnenten erkennen, automatisch markieren und per Reaktivierungskampagne zurückholen – Schritt für Schritt am Beispiel KlickTipp.">
+<link rel="canonical" href="https://uweklaos-hub.github.io/newsletter-kompass/inaktive-abonnenten-reaktivieren-klicktipp.html">
+<style>
+:root{--bg:#fff;--fg:#1d2430;--mut:#5b6573;--acc:#0b5fff;--line:#e3e7ee;--soft:#f5f7fb}
+@media (prefers-color-scheme:dark){:root{--bg:#12161d;--fg:#e8ecf2;--mut:#a3adbb;--acc:#7aa7ff;--line:#2a3140;--soft:#1a2029}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding-top:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+header a.brand{font-weight:700;font-size:1.15rem;color:var(--fg);text-decoration:none}
+nav{margin-top:6px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.95rem}
+nav a{color:var(--mut);text-decoration:none}nav a:hover{color:var(--acc)}
+h1{font-size:1.9rem;line-height:1.25;margin:28px 0 10px}
+h2{font-size:1.35rem;margin:32px 0 8px}
+p,li{margin:.6em 0}
+a{color:var(--acc)}
+.note{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.92rem;color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:14px 0}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;hyphens:auto;overflow-wrap:anywhere}
+th{background:var(--soft)}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600}
+.cards{display:grid;gap:12px;margin:18px 0}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.card a.t{font-weight:700;font-size:1.05rem;text-decoration:none}
+footer{margin-top:48px;padding-top:16px;padding-bottom:40px;border-top:1px solid var(--line);font-size:.9rem;color:var(--mut)}
+footer a{color:var(--mut)}
+</style></head><body>
+<header><a class="brand" href="index.html">Newsletter-Kompass</a><nav><a href="index.html">Start</a><a href="e-mail-marketing-einstieg.html">Einstieg</a><a href="newsletter-dsgvo-checkliste.html">DSGVO</a><a href="kostenlose-newsletter-tools.html">Gratis-Tools</a><a href="klicktipp-ueberblick.html">KlickTipp</a><a href="klicktipp-kosten.html">Kosten</a><a href="klicktipp-vs-brevo.html">vs. Brevo</a><a href="klicktipp-alternativen.html">Alternativen</a><a href="funnelcockpit-ueberblick.html">FunnelCockpit</a><a href="newsletter-tool-auswahl.html">Auswahlhilfe</a></nav></header>
+<main><h1>Inaktive Abonnenten reaktivieren: So gehst du in KlickTipp vor</h1>
+<p>Nicht jeder Abonnent liest mit. Wer über Monate keine deiner Mails öffnet, verursacht Kosten und kann laut Mailjet die Absender-Reputation belasten. Hier siehst du, wie du inaktive Kontakte erkennst, sie in KlickTipp automatisch markierst und mit einer Reaktivierungskampagne ein letztes Mal ansprichst.</p>
+<p class="note"><strong>Werbung / Affiliate-Hinweis:</strong> Diese Seite enthält Affiliate-Links. Kommt über einen solchen Link ein Kauf zustande, erhält der Betreiber eine Provision von Digistore24 bzw. dem Anbieter. Für dich ändert sich der Preis nicht.</p>
+<h2>Wer gilt als inaktiv?</h2>
+<p>Eine einheitliche Definition gibt es nicht. Die beiden Quellen setzen so an:</p>
+<table><tbody><tr><th>Anbieter</th><th>Definition</th></tr>
+<tr><td>KlickTipp</td><td>Ein bestätigter Kontakt, der im gewählten Zeitraum keine E-Mail geöffnet hat. Ein Klick zählt als Öffnung. Der Zeitraum ist frei wählbar zwischen 1 und 6 Monaten.</td></tr>
+<tr><td>Mailjet</td><td>Ein Kontakt, der seit drei Monaten keine E-Mail geöffnet oder angeklickt hat (bei Mailjet als Beispiel genannt).</td></tr></tbody></table>
+<p>Bedenke: Öffnungen sind nur eine Näherung. Warum die Zahl trügen kann, erklärt der Artikel <a href="newsletter-oeffnungsrate.html">Newsletter-Öffnungsrate</a>.</p>
+<h2>Schritt für Schritt in KlickTipp</h2>
+<ol>
+<li><strong>Tag vorbereiten:</strong> Lege unter Automation → Tags ein neues Tag an, das noch in keiner Kampagne vorkommt. Es muss ein universelles Tag sein, die Option „Multidimensionaler Tag“ also abwählen (importierte Tags sind standardmäßig multidimensional).</li>
+<li><strong>Passive Kontakte festlegen:</strong> Einstellungen (Zahnrad) → Kontaktverwaltung → Tags für Kontaktgruppen → Passive Kontakte. Dort das Tag eintragen, den Zeitraum von 1 bis 6 Monaten wählen und speichern.</li>
+<li><strong>Warten bis zur Nacht:</strong> KlickTipp prüft einmal pro Nacht. Die ersten markierten Kontakte erscheinen am Tag nach dem Speichern. Hat ein Kontakt noch nie geöffnet, zählt das Anmeldedatum, neue Kontakte werden also frühestens nach Ablauf des Zeitraums markiert.</li>
+<li><strong>Reaktivierungskampagne aufsetzen:</strong> Importiere die Kampagnenvorlage von KlickTipp, verlinke ein eigenes Freebie (zum Beispiel ein kostenloses PDF), ersetze die Platzhalter in eckigen Klammern und aktiviere die Kampagne. Kontakte mit dem Tag werden automatisch aufgenommen.</li>
+<li><strong>Ergebnis auswerten:</strong> Laut KlickTipp bleibt aktiv, wer das Freebie herunterlädt. Wer nicht reagiert, wird in der Vorlage nach einer Woche abgemeldet.</li>
+</ol>
+<p><strong>Gut zu wissen:</strong> Öffnet oder klickt ein markierter Kontakt wieder, entfernt KlickTipp das Tag automatisch, eine laufende Kampagne stoppt dadurch aber nicht. Nicht markiert werden unbestätigte und abgemeldete Kontakte sowie Adressen mit Hard Bounce. Startet eine Kampagne mit einem bereits genutzten Tag, erhalten alle in der ersten Nacht markierten Kontakte sie gleichzeitig.</p>
+<h2>Was in der Reaktivierungsmail stehen kann</h2>
+<ul>
+<li><strong>Angebot oder Inhalt:</strong> Mailjet nennt einen Rabatt oder einen besonders nützlichen Inhalt als Anreiz, bei KlickTipp ist es das Freebie.</li>
+<li><strong>Persönliche Frage:</strong> Alternativ fragst du schlicht und persönlich, woran es liegt.</li>
+<li><strong>Letzte Mail mit Entscheidung:</strong> Mailjet empfiehlt zuletzt eine Mail mit den Optionen „Ja, weiter senden“ und „Nein, abmelden“. Als Beispielfrist nennt der Artikel etwa 7 Tage.</li>
+<li><strong>Absender merken:</strong> Bitte die Empfänger, deine Adresse ins Adressbuch aufzunehmen.</li>
+</ul>
+<h2>Wann entfernst du Kontakte?</h2>
+<p>Reagiert jemand auch auf die Reaktivierung nicht, empfiehlt sowohl KlickTipp als auch Mailjet, den Kontakt aus der Liste zu nehmen. Ein gewisser Schwund ist normal: Laut Mailjet verliert eine Liste innerhalb eines Jahres etwa 25 bis 30 Prozent ihrer aktiven Leser. Mehr zu den technischen Grundlagen der Zustellung findest du in <a href="newsletter-zustellbarkeit-spf-dkim-dmarc.html">SPF, DKIM und DMARC</a>.</p>
+<h2>Was das für die Tool-Wahl bedeutet</h2>
+<p>Du brauchst ein Tool, das inaktive Kontakte automatisch erkennt und Kampagnen darauf starten lässt. KlickTipp bietet das laut eigener Dokumentation über Tags für passive Kontakte. Wie Tags statt Listen funktionieren, steht in <a href="klicktipp-tags-statt-listen.html">KlickTipp: Tags statt Listen</a>.</p>
+<p><a class="btn" href="https://www.klicktipp.com/?a=234427" rel="sponsored nofollow noopener">KlickTipp beim Anbieter ansehen (Werbung)</a></p>
+<p>Quellen: <a href="https://www.klicktipp.com/support/knowledge-base/tag-inactive-contacts/">KlickTipp: Inaktive Kontakte automatisch taggen</a> (aktualisiert 11.12.2026, abgerufen 21.12.2026); <a href="https://www.klicktipp.com/support/knowledge-base/reactivate-inactive-contacts/">KlickTipp: Reaktivierungskampagne</a> (aktualisiert 17.07.2026, abgerufen 21.12.2026); <a href="https://www.mailjet.com/blog/email-best-practices/inaktive-email-kontakte/">Mailjet: Inaktive E-Mail-Kontakte zurückgewinnen</a> (laut Seitenmetadaten geändert 19.05.2026, abgerufen 21.12.2026).</p>
+<h2>Verwandte Artikel</h2>
+<ul class="related"><li><a href="newsletter-segmentierung-grundlagen.html">Newsletter-Segmentierung: Grundlagen</a></li><li><a href="newsletter-oeffnungsrate.html">Newsletter-Öffnungsrate: Warum die Zahl trügt</a></li><li><a href="klicktipp-tags-statt-listen.html">KlickTipp: Tags statt Listen</a></li></ul>
+<p class="note">Wir haben die Tools nicht selbst getestet. Alle Angaben stützen sich auf veröffentlichte Tests und Herstellerangaben, die Quellen sind verlinkt. Preise und Funktionen können sich ändern, bitte vor dem Kauf beim Anbieter prüfen. Stand der Recherche: 21.12.2026. Keine Rechtsberatung.</p></main>
+<footer><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>
+<p>Newsletter-Kompass: unabhängige Orientierung zu E-Mail-Marketing für Selbständige. Alle Preise ohne Gewähr.</p></footer>
+
+</body></html>
