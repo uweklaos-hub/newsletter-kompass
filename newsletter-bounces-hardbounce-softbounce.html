@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Newsletter-Bounces: Hardbounce und Softbounce erklärt | Newsletter-Kompass</title>
+<meta name="description" content="Hardbounce oder Softbounce? Was Bounces im Newsletter bedeuten, welche Bounce-Rate als gut gilt und wie KlickTipp unzustellbare Adressen automatisch behandelt.">
+<link rel="canonical" href="https://uweklaos-hub.github.io/newsletter-kompass/newsletter-bounces-hardbounce-softbounce.html">
+<style>
+:root{--bg:#fff;--fg:#1d2430;--mut:#5b6573;--acc:#0b5fff;--line:#e3e7ee;--soft:#f5f7fb}
+@media (prefers-color-scheme:dark){:root{--bg:#12161d;--fg:#e8ecf2;--mut:#a3adbb;--acc:#7aa7ff;--line:#2a3140;--soft:#1a2029}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding-top:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+header a.brand{font-weight:700;font-size:1.15rem;color:var(--fg);text-decoration:none}
+nav{margin-top:6px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.95rem}
+nav a{color:var(--mut);text-decoration:none}nav a:hover{color:var(--acc)}
+h1{font-size:1.9rem;line-height:1.25;margin:28px 0 10px}
+h2{font-size:1.35rem;margin:32px 0 8px}
+p,li{margin:.6em 0}
+a{color:var(--acc)}
+.note{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.92rem;color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:14px 0}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;hyphens:auto;overflow-wrap:anywhere}
+th{background:var(--soft)}
+.btn{display:inline-block;background:var(--acc);color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600}
+.cards{display:grid;gap:12px;margin:18px 0}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.card a.t{font-weight:700;font-size:1.05rem;text-decoration:none}
+footer{margin-top:48px;padding-top:16px;padding-bottom:40px;border-top:1px solid var(--line);font-size:.9rem;color:var(--mut)}
+footer a{color:var(--mut)}
+</style></head><body>
+<header><a class="brand" href="index.html">Newsletter-Kompass</a><nav><a href="index.html">Start</a><a href="e-mail-marketing-einstieg.html">Einstieg</a><a href="newsletter-dsgvo-checkliste.html">DSGVO</a><a href="kostenlose-newsletter-tools.html">Gratis-Tools</a><a href="klicktipp-ueberblick.html">KlickTipp</a><a href="klicktipp-kosten.html">Kosten</a><a href="klicktipp-vs-brevo.html">vs. Brevo</a><a href="klicktipp-alternativen.html">Alternativen</a><a href="funnelcockpit-ueberblick.html">FunnelCockpit</a><a href="newsletter-tool-auswahl.html">Auswahlhilfe</a></nav></header>
+<main>
+<h1>Newsletter-Bounces: Hardbounce und Softbounce erklärt</h1>
+<p>Nicht jede Mail, die du verschickst, kommt an. Wenn der Empfangsserver sie zurückweist, spricht man von einem Bounce. Hier erfährst du, welche Arten es gibt, ab wann die Bounce-Rate auffällig wird und was dein Newsletter-Tool automatisch für dich erledigt.</p><p class="note"><strong>Werbung / Affiliate-Hinweis:</strong> Diese Seite enthält Affiliate-Links. Kommt über einen solchen Link ein Kauf zustande, erhält der Betreiber eine Provision von Digistore24 bzw. dem Anbieter. Für dich ändert sich der Preis nicht.</p>
+<h2>Hardbounce und Softbounce im Vergleich</h2>
+<table><tr><th></th><th>Hardbounce</th><th>Softbounce</th></tr>
+<tr><td>Art des Problems</td><td>Dauerhaft</td><td>Vorübergehend</td></tr>
+<tr><td>Typische Ursachen</td><td>Adresse ungültig, existiert nicht mehr oder ist inaktiv</td><td>Postfach voll, Server kurzzeitig nicht erreichbar</td></tr>
+<tr><td>Empfehlung</td><td>Adresse aus der Liste entfernen</td><td>Später erneut versuchen; das Tool wiederholt den Versand meist selbst</td></tr></table>
+<h2>Ab wann ist die Bounce-Rate zu hoch?</h2>
+<p>Die Bounce-Rate ist der Anteil nicht zugestellter Mails an allen versendeten Mails (Bounces geteilt durch Versendete mal 100). Laut EmailToolTester liegt der Durchschnitt in den dort zitierten Branchenberichten bei etwa 1 %, unter 2 % gilt als gut. Höhere Werte können auf eine schwache Absenderreputation, schlechte Anmeldequalität oder ein ungeeignetes Tool hindeuten.</p>
+<h2>Was du gegen Bounces tun kannst</h2>
+<ul><li><strong>Hardbounces entfernen:</strong> Gute Tools machen das automatisch, prüfe es trotzdem in den Einstellungen.</li>
+<li><strong>Nur bestätigte Adressen anschreiben:</strong> Mit <a href="double-opt-in-newsletter-einrichten.html">Double-Opt-in</a> landen Tippfehler und Fantasieadressen gar nicht erst in der Liste.</li>
+<li><strong>Liste regelmäßig prüfen:</strong> Wer lange nichts öffnet, ist ein Kandidat für die <a href="inaktive-abonnenten-reaktivieren-klicktipp.html">Reaktivierung oder Bereinigung</a>.</li>
+<li><strong>Technik sauber aufsetzen:</strong> Authentifizierung und Absenderreputation findest du in der <a href="newsletter-zustellbarkeit-spf-dkim-dmarc.html">Zustellbarkeits-Checkliste</a>.</li></ul>
+<h2>So behandelt KlickTipp Bounces</h2>
+<p>Laut Wissensdatenbank von KlickTipp läuft das Bounce-Management automatisch. Die Angaben im Überblick:</p>
+<table><tr><th>Fall</th><th>Verhalten laut KlickTipp</th></tr>
+<tr><td>Hardbounce</td><td>Die Adresse wird nach der ersten Unzustellbarkeitsmeldung sofort markiert und auf die globale Ausschlussliste gesetzt. Sie bleibt als Hardbounce in den Kontakten, wird aber nicht mehr angeschrieben.</td></tr>
+<tr><td>Softbounce</td><td>Die Adresse wird zwei Wochen vom Versand ausgeschlossen. Danach entfernt das System den Status automatisch.</td></tr>
+<tr><td>Spam-Beschwerde (automatisch, durch den Empfänger-Provider)</td><td>Sperre für zwei Wochen, danach wird der Status entfernt.</td></tr>
+<tr><td>Spam-Beschwerde (manuell, durch den Empfänger)</td><td>Dauerhafte Sperre, kein erneuter Versand möglich.</td></tr></table>
+<p>Als Grenzwert nennt KlickTipp für Spam-Beschwerden 0,2 % der versendeten Mails, also höchstens 20 pro 10.000 Mails. Mehr zum Tool findest du in <a href="klicktipp-ueberblick.html">KlickTipp im Überblick</a>; einen Einstieg in die Messwerte gibt der Artikel zu den <a href="newsletter-kennzahlen-klickrate-benchmarks.html">Newsletter-Kennzahlen</a>.</p>
+<p><a class="btn" href="https://www.klicktipp.com/?a=234427" rel="sponsored nofollow noopener">KlickTipp beim Anbieter ansehen (Werbung)</a></p>
+<p>Quellen: <a href="https://www.klicktipp.com/support/knowledge-base/global-bounce-management/" rel="nofollow noopener">KlickTipp, Globales Bounce-Management</a> (aktualisiert 11.12.2026), abgerufen am 28.12.2026; <a href="https://www.emailtooltester.com/en/blog/email-marketing-kpis/" rel="nofollow noopener">EmailToolTester, Email Marketing KPIs</a> (Stand 02.11.2026), abgerufen am 28.12.2026.</p>
+<h2>Verwandte Artikel</h2>
+<ul class="related"><li><a href="newsletter-zustellbarkeit-spf-dkim-dmarc.html">Newsletter-Zustellbarkeit: SPF, DKIM, DMARC</a></li><li><a href="inaktive-abonnenten-reaktivieren-klicktipp.html">Inaktive Abonnenten reaktivieren: So gehst du in KlickTipp vor</a></li><li><a href="double-opt-in-newsletter-einrichten.html">Double-Opt-in einrichten: Ablauf und Checkliste</a></li></ul>
+<p class="note">Wir haben die Tools nicht selbst getestet. Alle Angaben stützen sich auf veröffentlichte Tests und Herstellerangaben, die Quellen sind verlinkt. Preise und Funktionen können sich ändern, bitte vor dem Kauf beim Anbieter prüfen. Stand der Recherche: 28.12.2026. Keine Rechtsberatung.</p>
+</main>
+<footer><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>
+<p>Newsletter-Kompass: unabhängige Orientierung zu E-Mail-Marketing für Selbständige. Alle Preise ohne Gewähr.</p></footer>
+</body></html>
